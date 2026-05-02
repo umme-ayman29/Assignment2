@@ -1,0 +1,1 @@
+A simple java console based checkout system that handles multiple product purchases, calculates sobtotal, discount, delivery fee and generates a final receipt using loops, arrays, conditionals , type casting, ternery operations.
